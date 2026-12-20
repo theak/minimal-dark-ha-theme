@@ -49,6 +49,8 @@ With [card-mod](https://github.com/thomasloven/lovelace-card-mod) installed, the
 
 - sets button card labels in 14px medium weight, matching tile names and card headings;
 - rounds the to-do list's "Add item" field like the cards and removes its underline.
+- centers headings vertically on the tiles they share a row with, instead of sitting at the
+  bottom of the row.
 
 Without card-mod, these rules are ignored.
 

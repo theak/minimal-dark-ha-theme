@@ -524,6 +524,8 @@ Minimal Dark:
   # - Picture entity names (camera feeds) are a small frosted chip in the corner instead of
   #   a full-width bar.
   # - Glance card states (Open, Closed) are secondary text, so names stay the focus.
+  # - Headings that share a row with tiles are centered vertically on them, instead of
+  #   sitting at the bottom of the row.
   # - The to-do list's "Add item" field is rounded like the cards, with no underline at rest
   #   or on focus. Its styles live in ha-input's shadow DOM, so they're reached through the
   #   variables it reads; the add button gets the real accent back. (card-mod-card-yaml would
@@ -551,6 +553,9 @@ Minimal Dark:
     ha-card[role="button"]:active,
     :host(hui-tile-card) ha-card:active {
       transform: scale(0.97);
+    }
+    :host(hui-heading-card) ha-card {
+      justify-content: center;
     }
     :host(hui-picture-entity-card) .footer.single {
       left: 10px;
