@@ -51,6 +51,7 @@ With [card-mod](https://github.com/thomasloven/lovelace-card-mod) installed, the
 - rounds the to-do list's "Add item" field like the cards and removes its underline.
 - centers headings vertically on the tiles they share a row with, instead of sitting at the
   bottom of the row.
+- sets headings with the `row-label` class flush left at 15px, for room labels beside tiles.
 
 Without card-mod, these rules are ignored.
 

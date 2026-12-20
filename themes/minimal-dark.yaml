@@ -526,6 +526,8 @@ Minimal Dark:
   # - Glance card states (Open, Closed) are secondary text, so names stay the focus.
   # - Headings that share a row with tiles are centered vertically on them, instead of
   #   sitting at the bottom of the row.
+  # - Headings with the row-label class are set flush left at 15px, for room labels beside
+  #   tiles.
   # - The to-do list's "Add item" field is rounded like the cards, with no underline at rest
   #   or on focus. Its styles live in ha-input's shadow DOM, so they're reached through the
   #   variables it reads; the add button gets the real accent back. (card-mod-card-yaml would
@@ -556,6 +558,12 @@ Minimal Dark:
     }
     :host(hui-heading-card) ha-card {
       justify-content: center;
+    }
+    :host(.row-label) {
+      --ha-heading-card-title-font-size: 15px;
+    }
+    :host(.row-label) .container {
+      padding-inline: 0;
     }
     :host(hui-picture-entity-card) .footer.single {
       left: 10px;
